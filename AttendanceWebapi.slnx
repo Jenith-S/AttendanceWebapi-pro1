@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Attendance.Application/Attendance.Application.csproj" />
+  <Project Path="attendance.Domain/attendance.Domain.csproj" />
+  <Project Path="Attendance.Infrastructure/Attendance.Infrastructure.csproj" />
+  <Project Path="AttendanceWebapi/AttendanceWebapi.csproj" />
+</Solution>
